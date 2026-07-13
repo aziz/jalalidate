@@ -1,4 +1,4 @@
-module Jalalidate
+class JalaliDate
   class Cli
 
     # prints today's date in jalali calendar to STDOUT

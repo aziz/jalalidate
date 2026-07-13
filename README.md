@@ -13,7 +13,7 @@ Jalalidate provides simple APIs for:
 Add this line to your application's Gemfile:
 
 ```ruby
- gem 'jalalidate' 
+ gem 'jalali-date' 
 ```
 
 And then execute:
@@ -22,12 +22,12 @@ And then execute:
 
 Or install it manually:
 
-    $ gem install jalalidate
+    $ gem install jalali-date
 
 ## Usage
 Date conversion and class methods:
 ```ruby
-require 'jalalidate'
+require 'jalali_date'
 
 # Create a jalali date object:
 j_date = JalaliDate.new(1402,02,25)

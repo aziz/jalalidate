@@ -5,7 +5,7 @@ if RUBY_VERSION < '1.9'
   $KCODE = 'u'
 end
 require "date"
-require "jalalidate_parser"
+require "jalali_date_parser"
 
 class JalaliDate
 

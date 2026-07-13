@@ -1,6 +1,6 @@
 #!/usr/bin/env ruby
 $LOAD_PATH.unshift(File.join(File.dirname(__FILE__), '..', 'lib'))
-require 'jalalidate'
-require 'jalalidate/cli'
+require 'jalali_date'
+require 'jalali_date/cli'
 
-Jalalidate::Cli.jdate(*ARGV)
+JalaliDate::Cli.jdate(*ARGV)

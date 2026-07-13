@@ -24,7 +24,7 @@
 #   }
 
 require "date"
-require "jalalidate"
+require "jalali_date"
 
 module JalaliDateParser
   PERSIAN_DIGITS = "۰۱۲۳۴۵۶۷۸۹"
